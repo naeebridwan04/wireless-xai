@@ -1,0 +1,100 @@
+[
+  [
+    "XAI libraries",
+    "SHAP",
+    "https://shap.readthedocs.io/",
+    "Explains predictions using Shapley-value approximations. DeepExplainer is useful for neural models, such as the beam predictor in this survey.",
+    "Used in surveyed work"
+  ],
+  [
+    "XAI libraries",
+    "LIME",
+    "https://github.com/marcotcr/lime",
+    "Fits a simple local model around a prediction. For wireless signals, the input changes should respect the signal structure.",
+    "Method in surveyed work"
+  ],
+  [
+    "XAI libraries",
+    "Captum",
+    "https://captum.ai/",
+    "A PyTorch library for Integrated Gradients, DeepLIFT and other attribution methods. Useful for studying differentiable receivers.",
+    "Related tool"
+  ],
+  [
+    "XAI libraries",
+    "Alibi Explain",
+    "https://github.com/SeldonIO/alibi",
+    "An explanation library with attribution and counterfactual methods. Useful for comparing different explanation approaches.",
+    "Related tool"
+  ],
+  [
+    "Wireless simulation & datasets",
+    "Sionna",
+    "https://github.com/NVlabs/sionna",
+    "A communication-system simulation framework with physical-layer and ray-tracing tools. Useful for controlled receiver experiments.",
+    "Used in DeepRx study"
+  ],
+  [
+    "Wireless simulation & datasets",
+    "DeepMIMO",
+    "https://www.deepmimo.net/",
+    "A ray-tracing dataset framework for MIMO channels and beams. Useful for studying generalization across environments.",
+    "Used in X-CE study"
+  ],
+  [
+    "Wireless simulation & datasets",
+    "RadioML 2016 / 2018",
+    "https://www.deepsig.ai/datasets/",
+    "Radio signal datasets for modulation classification at different SNRs. Useful for benchmarking explanation methods; check dataset terms.",
+    "Related benchmark family"
+  ],
+  [
+    "Wireless simulation & datasets",
+    "GNU Radio",
+    "https://www.gnuradio.org/",
+    "A software-defined radio framework for building signal-processing flowgraphs. Useful for collecting and testing real wireless signals.",
+    "Related tool"
+  ],
+  [
+    "Reference implementations",
+    "AM4C / channel estimation code",
+    "https://github.com/tnd-lab/Generative-and-Explainable-AI-for-High-Dimensional-Channel-Estimation",
+    "Companion repository for Nguyen and Do’s generative channel-estimation study. A starting point for exploring the AM4C framework.",
+    "Paper companion"
+  ],
+  [
+    "Reference implementations",
+    "NVIDIA neural_rx",
+    "https://github.com/NVlabs/neural_rx",
+    "A neural receiver implementation for training and evaluating 5G NR multi-user MIMO systems. Related infrastructure, not the exact DeepRx probing experiment.",
+    "Related implementation"
+  ],
+  [
+    "Reference implementations",
+    "Rohde & Schwarz NeuralReceiver",
+    "https://github.com/Rohde-Schwarz/NeuralReceiver",
+    "A framework for comparing learned and conventional physical-layer receivers, including DeepRx-style models.",
+    "Related implementation"
+  ],
+  [
+    "Evaluation & development",
+    "Quantus",
+    "https://github.com/understandable-machine-intelligence-lab/Quantus",
+    "A toolkit for measuring explanation quality. Adapt its perturbations and metrics to the structure of wireless signals.",
+    "Related evaluation framework"
+  ],
+  [
+    "Evaluation & development",
+    "PyTorch",
+    "https://pytorch.org/",
+    "A deep-learning framework with automatic differentiation. Supports CNNs, RNNs and gradient-based explanation methods.",
+    "Related framework"
+  ],
+  [
+    "Evaluation & development",
+    "TensorFlow",
+    "https://www.tensorflow.org/",
+    "A deep-learning framework for training models and computing gradients. Useful for implementing compatible explanation methods.",
+    "Related framework"
+  ]
+]
